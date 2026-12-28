@@ -1,0 +1,6 @@
+.env
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+# Licensed option data: keep local, never commit or redistribute
+data/
