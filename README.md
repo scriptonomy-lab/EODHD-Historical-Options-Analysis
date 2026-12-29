@@ -1,7 +1,7 @@
 # Historical AAPL options analysis with EODHD APIs
 
 Daily 30-day ATM implied volatility, 30-day 25-delta skew and open interest for AAPL from
-2023-10-02 to 2026-12-14, built in Python from EODHD's US Stock Options Data API.
+2023-10-02 to 2026-12-14, built in Python from [EODHD's US Stock Options Data API](https://eodhd.com/marketplace/unicornbay/options).
 
 ## Contents
 
@@ -35,4 +35,4 @@ runs read the cache and make no calls. `data_checks.ipynb` needs this cache and 
 full chain for 39 dates, one per month (97 requests for the 40 full chains, including
 2024-01-31).
 
-The option records are licensed by EODHD and aren't included in this repository.
+The option records are licensed by EODHD APIs and aren't included in this repository.
